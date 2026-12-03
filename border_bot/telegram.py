@@ -5,6 +5,7 @@ logger = logging.getLogger(__name__)
 
 
 class TelegramError(Exception):
+    pass
 
 
 class Telegram:
