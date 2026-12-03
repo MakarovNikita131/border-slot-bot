@@ -1,0 +1,30 @@
+# Secrets and personal data
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite*-*
+*.log
+
+# Python and tools
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local browsers and editors
+chromedriver
+chromedriver.exe
+.idea/
+.vscode/
+.DS_Store
